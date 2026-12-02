@@ -2,6 +2,8 @@
 
 Contributors: Eloise He, Serrie Hong, Xinyu Lee, Liz Huang
 
+**Live dashboard:** https://eloisehe.here/lasers-in-the-night-sky/Final_proj_laser_dashboard.html
+
 INFO 201 (Autumn 2026) final project: a dashboard that looks at laser strikes on aircraft alongside flight traffic across the U.S.
 
 ## Files
