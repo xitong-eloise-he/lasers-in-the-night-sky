@@ -1,6 +1,6 @@
 # Lasers in the Night Sky: Laser Strikes and Flight Traffic Across the U.S.
 
-Contributors: Eloise, Serrie, Xinyu Lee, Liz Huang
+Contributors: Eloise He, Serrie Hong, Xinyu Lee, Liz Huang
 
 INFO 201 (Autumn 2026) final project: a dashboard that looks at laser strikes on aircraft alongside flight traffic across the U.S.
 
